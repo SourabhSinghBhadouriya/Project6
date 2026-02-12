@@ -6,9 +6,9 @@ provider "aws" {
 resource "aws_s3_bucket" "website_bucket" {
 
   bucket = "sourabh-project2-static-site-12345"
- tag = {
+ tags = {
 
-    Environment = "Dev"
+    Environment = "Dev_branch"
 
     Project     = "Version-Control"
   
